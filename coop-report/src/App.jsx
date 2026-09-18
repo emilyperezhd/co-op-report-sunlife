@@ -10,19 +10,19 @@ import { useState, useEffect } from "react";
 import bankingImg from "../Images/bankingDrawer.png";
 import pencilImg from "../Images/pencilNotification.png";
 import agentImg from "../Images/agent.png";
-import image1 from "../Images/image1.png";
+//import image1 from "../Images/image1.png";
 import image2 from "../Images/image2.png";
-import image3 from "../Images/image3.png";
-import image4 from "../Images/image4.png";
-import image5 from "../Images/image5.png";
-import image6 from "../Images/image6.png";
-import image7 from "../Images/image7.png";
-import image8 from "../Images/image8.png";
+//import image3 from "../Images/image3.png";
+//import image4 from "../Images/image4.png";
+//import image5 from "../Images/image5.png";
+//import image6 from "../Images/image6.png";
+//import image7 from "../Images/image7.png";
+//import image8 from "../Images/image8.png";
 import image9 from "../Images/image9.png";
 import image10 from "../Images/image10.png";
 import image11 from "../Images/image11.png";
-import image12 from "../Images/image12.png";
-import image13 from "../Images/image13.png";
+//import image12 from "../Images/image12.png";
+//import image13 from "../Images/image13.png";
 
 // Which image shows in each "The Work" project card (matched by imageKey below).
 const SECTION_IMAGES = {
@@ -33,19 +33,19 @@ const SECTION_IMAGES = {
 
 // Bonus gallery photos. Add more rows any time — just import the file above first.
 const GALLERY_PHOTOS = [
-  { src: image1, caption: "" },
+  //{ src: image1, caption: "" },
   { src: image2, caption: "" },
-  { src: image3, caption: "" },
-  { src: image4, caption: "" },
-  { src: image5, caption: "" },
-  { src: image6, caption: "" },
-  { src: image7, caption: "" },
-  { src: image8, caption: "" },
+  //{ src: image3, caption: "" },
+  //{ src: image4, caption: "" },
+  //{ src: image5, caption: "" },
+  //{ src: image6, caption: "" },
+  //{ src: image7, caption: "" },
+  //{ src: image8, caption: "" },
   { src: image9, caption: "" },
   { src: image10, caption: "" },
   { src: image11, caption: "" },
-  { src: image12, caption: "" },
-  { src: image13, caption: "" },
+  //{ src: image12, caption: "" },
+  //{ src: image13, caption: "" },
 ];
 
 /* ============================================================
@@ -73,10 +73,10 @@ const CONTENT = {
 
     goals: {
     intro: `Coming into this term, I mostly wanted to get outside the classroom and see what building software for real people actually feels like.`,
-    jobGoals: `Get real experience working on a team, not just a group project — actually being part of a product from start to finish, and understanding what it takes to bring something from an idea to something people use.`,
+    jobGoals: `Get real experience working on a team, not just a group project — actually being part of a product from start to finish, learning how to work within an Agile/Scrum setup with daily updates and tools like Jira to track my work, and understanding what it takes to bring something from an idea to something people use.`,
     skillsWanted: `Get more comfortable with front-end development in general — writing cleaner components, understanding accessibility, and getting better at communicating with people outside of engineering, like QA and business analysts.`,
     techWanted: `Learn new technologies and tools I hadn't been exposed to in school, get a better sense of how the front end connects to everything else in a bigger system, and hopefully get some hands-on exposure to AI along the way.`,
-    reflection: `Looking back, I got pretty much everything I hoped for and then some. I worked on real, end-to-end projects with a full team, picked up new front-end skills and tools along the way, and the AI piece turned into way more than I expected — I ended up helping build an AI governance platform through the Innovation Challenge that's still being used today. My Skills Developed section below goes into more detail on everything I walked away with.`,
+    reflection: `Looking back, I got pretty much everything I hoped for and then some. I worked on real, end-to-end projects with a full team, picked up new front-end skills and tools, and the AI piece turned into way more than I expected — I ended up helping build an AI governance platform through the Innovation Challenge that's now used by leadership within Canadian Operations to speed up governance reviews and cut down on the back-and-forth teams used to spend chasing missing information.`,
   },
 
   jobSections: [
@@ -87,6 +87,9 @@ const CONTENT = {
         `As a Front-End Developer, I contributed to the design and development of reusable user interface components that support 
         Sun Life's digital customer experiences. My work focused on creating maintainable, accessible, and user-friendly solutions 
         while collaborating closely with developers, quality assurance teams, designers, business analysts, and project stakeholders.`,
+        `Day to day, that meant working primarily in React and JavaScript, integrating with back-end services built in Java, and using 
+        Jira to plan and track my work through an Agile/Scrum process — with Microsoft Copilot helping speed up parts of the workflow 
+        along the way.`,
       ],
     },
     {
@@ -105,6 +108,7 @@ const CONTENT = {
         "Managing user interactions and error handling workflows",
         "Ensuring accessibility and usability standards were maintained",
         "Supporting a consistent user experience across different applications and journeys",
+        "Supporting QA testers by clarifying requirements and helping track down issues during test cycles",
       ],
       closing: `Through this project, I gained valuable experience building enterprise-level reusable components while learning 
       how front-end systems interact with APIs, validation services, and backend applications.`,
@@ -123,6 +127,7 @@ const CONTENT = {
         "Developing intuitive notification interfaces",
         "Enhancing accessibility and user engagement",
         "Helping create reusable functionality leveraged across multiple applications and journeys",
+        "Supporting QA testers with requirement clarifications and issue reproduction",
       ],
       closing: `This project reinforced the importance of designing scalable components that can be shared across enterprise 
       platforms while maintaining a high-quality user experience.`,
@@ -152,6 +157,10 @@ const CONTENT = {
     {
       color: "coral",
       title: "Student Gigs Beyond the Core Role",
+      paragraphs: [
+        `Beyond my core role, I picked up two "gigs" through Sun Life's internal opportunity marketplace — a program that lets employees 
+        apply for part-time positions on other teams, on top of their regular job, to get exposure to different areas of the business.`,
+      ],
       subsections: [
         {
           subtitle: "API Software Engineering Gig",
@@ -202,6 +211,7 @@ const CONTENT = {
             "API integration and end-to-end systems thinking",
             "AI governance and workflow automation concepts",
             "Cross-functional collaboration within a large tech organization",
+            "Hands-on experience with React, Java, and Microsoft Copilot in an enterprise setting",
           ],
         },
         right: {
@@ -212,6 +222,7 @@ const CONTENT = {
             "Problem solving in complex enterprise environments",
             "Adaptability when balancing multiple projects",
             "Presentation and storytelling for leadership audiences",
+            "Working in an Agile/Scrum environment, including daily updates and sprint tracking in Jira",
           ],
         },
       },
@@ -430,7 +441,7 @@ export default function CoopReportSite() {
           --content-width: 1180px;
         }
         * { box-sizing: border-box; }
-        .page { position: relative; font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--ink); min-height: 100vh; overflow-x: hidden; }
+        .page { position: relative; font-family: 'Inter', system-ui, sans-serif; background: var(--cream); color: var(--ink); min-height: 100vh; overflow-x: hidden; padding-top: 54px; }
         .display { font-family: 'Baloo 2', 'Inter', sans-serif; }
         @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
 
@@ -438,7 +449,7 @@ export default function CoopReportSite() {
         .blob-field svg { position: absolute; }
 
         .nav {
-          position: sticky; top: 0; z-index: 30;
+          position: fixed; top: 0; left: 0; right: 0; z-index: 30;
           display: flex; align-items: center; gap: 6px; justify-content: center; flex-wrap: wrap;
           padding: 10px 16px; background: rgba(255,250,240,0.9); backdrop-filter: blur(8px);
           border-bottom: 2px solid var(--line);
@@ -492,11 +503,12 @@ export default function CoopReportSite() {
         .section-image { margin: 4px 0 16px; border-radius: 14px; overflow: hidden; }
         .section-image img { width: 100%; max-height: 360px; object-fit: cover; display: block; }
 
-        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
-        .photo-tile { position: relative; background: var(--paper); border-radius: 14px; padding: 10px 10px 12px; box-shadow: 0 6px 16px rgba(36,34,47,0.10); transform: rotate(-1.5deg); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+        @media (max-width: 700px) { .gallery-grid { grid-template-columns: repeat(2, 1fr); } }
+        .photo-tile { position: relative; background: var(--paper); border-radius: 14px; padding: 12px 12px 14px; box-shadow: 0 6px 16px rgba(36,34,47,0.10); transform: rotate(-1.5deg); }
         .photo-tile:nth-child(even) { transform: rotate(1.5deg); }
-        .photo-tile img { width: 100%; height: 150px; object-fit: cover; border-radius: 8px; display: block; }
-        .photo-tile .caption { width: 100%; font-size: 13px; padding: 8px 4px 0; text-align: center; color: var(--ink-soft); }
+        .photo-tile img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 10px; display: block; }
+        .photo-tile .caption { width: 100%; font-size: 14px; padding: 10px 4px 0; text-align: center; color: var(--ink-soft); }
 
         .ack-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
         .ack-card { background: var(--paper); border: 2px solid var(--line); border-radius: 18px; padding: 22px 18px; text-align: center; }
