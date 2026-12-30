@@ -7,8 +7,17 @@ export default function WorkRow({ item }) {
     <article className="work-row">
       <div className="work-num label">{item.number}</div>
 
-      <div className="work-head">
-        <h3 className="display">{item.title}</h3>
+      <div className="work-left">
+        <div className="work-head">
+          <h3 className="display">{item.title}</h3>
+        </div>
+
+        {image && (
+          <figure className="work-figure">
+            <img src={image} alt={item.title} />
+            {item.imageCaption && <figcaption className="label">{item.imageCaption}</figcaption>}
+          </figure>
+        )}
       </div>
 
       <div className="work-body">
@@ -52,13 +61,6 @@ export default function WorkRow({ item }) {
           </div>
         )}
       </div>
-
-      {image && (
-        <figure className="work-figure">
-          <img src={image} alt={item.title} />          
-          {item.imageCaption && <figcaption className="label">{item.imageCaption}</figcaption>}
-        </figure>
-      )}
     </article>
   );
 }

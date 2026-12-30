@@ -6,38 +6,38 @@ export const FALL_2026 = {
   term: "Fall 2026",
   name: "Emily Perez",
   role: "Front-End Developer Co-op",
-  employer: "Sun Life Financial",
+  employer: "Sunlife Financial",
   reportType: "Co-op Work Report",
   descriptor:
-    "Back on the Solstice team as a front-end developer, with a new set of projects and a wider scope.",
+    "A second term focused on shared digital tools, application development, and broader team responsibilities.",
   placeholder: false,
 
-  abstract: `Fall was my second term at Sun Life, but it looked pretty different from the summer. I moved onto the shared ChatBot that runs across our apps, competed in another innovation challenge, got asked to keep working on the AI project from the summer, and took on my first backend work through the internal gig marketplace. Here's what I actually did.`,
+  abstract: `During my second co-op term at Sunlife, I contributed to shared website features, modernized backend services, and built a prototype for a student innovation challenge. I also contributed to a Canadian Operations-wide project to organize information about employee-created AI tools and took on additional team responsibilities.`,
 
   employerInfo: {
-    intro: `Sun Life Financial is a Canadian financial services company offering insurance, wealth, and asset management products. Founded in 1865 and headquartered in Toronto, Sun Life now has more than 34,000 employees and roughly 200 co-op students, serving clients across Canada, the U.S., the U.K., and parts of Asia. I worked out of the Waterloo and Toronto offices for both of my co-op terms.`,
-    team: `I came back to the same Solstice team for my second term. Solstice builds the "One Sun" experiences used across every line of business at Sun Life, with the goal of reducing call center volume and giving clients more digital self-serve options instead of needing to call in. The team is made up of one product owner, one scrum master, three QA specialists, three software engineers, and three front-end developers — including myself — and we work together end-to-end, from requirements through to QA and release.`,
-    scope: `Coming back for a second term, my work spread out more than it had in the summer. I was mostly in the header/footer and ChatBot code, picked up some API work through the internal gig marketplace, and kept going on the AI side with the AI Strategy and Transformation team.`,
+    intro: `Sunlife Financial is a Canadian financial services company that provides insurance, wealth management, and asset management products. Founded in 1865 and headquartered in Toronto, it serves clients in Canada, the United States, the United Kingdom, and parts of Asia. I worked from the Waterloo and Toronto offices during my co-op terms.`,
+    team: `I returned to Solstice, a team that develops digital experiences shared across Sunlife's lines of business. These experiences help clients complete common tasks online and find support without needing to call. The team included a product owner, scrum master, business analyst, three quality assurance specialists, three software engineers, and three front-end developers, including me.`,
+    scope: `My work included a chatbot for websites across different lines of business, backend service updates, a delivery-tracking prototype, and team documentation and coordination.`,
   },
 
   goals: {
-    intro: `Coming back for a second term, I didn't want to just do the summer over again. I wanted more responsibility, and I wanted to see the other side of the stack.`,
+    intro: `For this term, I set goals that would broaden my technical experience and help me contribute more independently to a development team.`,
     items: [
       {
-        title: "Job-related goals",
-        text: `Take on more ownership than I had as a first-term student, and get to the point where other teams came to me with questions. I also wanted to keep the AI project from the summer going instead of letting it end with the challenge.`,
+        title: "Take on more responsibility",
+        text: `I aimed to own work from planning through testing, communicate progress clearly, and become a dependable point of contact for the features I worked on. I later led team meetings for several weeks and presented project updates.`,
       },
       {
-        title: "Skills I wanted to build",
-        text: `Backend experience, mostly. I'd spent a whole term on the front end and had no idea what happened past the API, so I wanted to learn the build and deployment side. I also wanted to get better at writing documentation other developers could follow.`,
+        title: "Build backend experience",
+        text: `I wanted to understand how backend services are built, tested, and prepared for release, complementing my front-end experience. Updating backend services gave me practical experience with Java and build pipelines, which led my team to trust me with connecting our front-end chatbot and Pencil notifications to their backend endpoints.`,
       },
       {
-        title: "Technologies I wanted to use",
-        text: `Java, Spring Boot, Gradle, Jenkins, and the Microsoft Power Platform — Lists, Power Automate and Agent Builder. Anything I hadn't touched in school, really.`,
+        title: "Improve collaboration and documentation",
+        text: `I set out to write clearer technical guides and work effectively with people in different roles. I produced setup and deployment documentation and collaborated with front-end, backend, and quality engineering colleagues.`,
       },
       {
-        title: "Reflecting back",
-        text: `I got all of it. I ended up leading sprints for a few weeks, presenting at sprint reviews, and getting asked to stay on the AI project after the challenge. The backend work was the hardest thing I did all year, and it had almost nothing to do with writing code.`,
+        title: "Apply my skills across projects",
+        text: `I wanted to contribute to work beyond my primary front-end responsibilities. During the term, I supported a student innovation prototype, helped with a Canadian Operations-wide AI inventory, and took on a separate backend assignment.`,
       },
     ],
   },
@@ -45,138 +45,99 @@ export const FALL_2026 = {
   work: [
     {
       number: "03.1",
-      title: "ChatBot Modernization",
+      title: "Shared Chatbot",
+      imageKey: "chatbot",
+      imageCaption: "The shared chatbot integrated into a Sunlife website.",
       paragraphs: [
-        `My main project in the fall was the shared ChatBot. Every Helios app had its own way of getting a client into a chat, and we wanted one button any app could drop in — same spot, same behaviour, in English and French, and usable with a keyboard.`,
-        `I built the Chat with Us button from scratch, because the Helios component we had didn't do what we needed. We tried switching to it partway through and it didn't work out, so the custom one stayed. After that I hooked it up to the existing Lex chat, got the French copy in, sorted out where it sits on the page in each app, and made sure the other applications could actually load it.`,
+        `I helped create a consistent way for clients to open the chatbot from websites across different lines of business. The feature needed to work in English and French, support keyboard navigation, and fit into applications with different page layouts.`,
+        `I built the chatbot button and connected it to the existing chat service. I also updated a shared library that provides relevant application context and helped other development teams add the chatbot to their websites.`,
       ],
       bullets: [
-        "Built the button from scratch, including its states, French labels and keyboard access",
-        "Reconnected the existing Lex chat behind the new button",
-        "Made it loadable by the other apps and kept the footer alignment right in each one",
-        "Wrote tests for the button and the notification-style behaviour around it",
-      ],
-      closing: `The goal was one accessible chat entry point everywhere, instead of every app building its own.`,
-      subsections: [
-        {
-          title: "The session library",
-          text: `The chat service needs to know which product or account someone is looking at. I updated our shared user-session library and connected a few apps to it — Product Detail, Make-a-Contribution, and a couple of others we were prepping for testing. It cut out a lot of the same request code being copied into every app.`,
-        },
-        {
-          title: "A guide for other teams",
-          text: `At the end of the term I wrote a step-by-step guide for other teams to add the ChatBot to their app — local setup, the session library, the config, and the changes they need to make. A teammate reviewed it before I called it done.`,
-        },
+        "Implemented the button, bilingual labels, and keyboard-accessible interactions",
+        "Connected the chatbot to the existing chat service and shared application library",
+        "Added automated tests and documented the steps for other teams to adopt it",
       ],
     },
     {
       number: "03.2",
-      title: "Second Innovation Challenge: Delivery Flow 360",
+      title: "Sunlife Student Innovation: Delivery Flow 360",
+      imageKey: "deliveryFlowTeam",
+      imageCaption: "Student team and mentor for this project.",
       paragraphs: [
-        `The fall challenge was about delivery visibility. Work gets spread across teams and tools, so nobody can easily answer "where is this stuck?" I built an interactive prototype called Delivery Flow 360 — HTML, CSS and JavaScript, with made-up demo data — to show what a shared view could look like.`,
-        `The timeline and the cross-team dependencies were the parts I cared about. You could follow a piece of work across stages, see which team was waiting on which, and tell waiting time apart from actual work time. I also added a helper panel that explained what you were looking at and suggested what to do next. I presented it to the judges and took their questions.`,
+        `For the Sunlife Student Innovation challenge, I developed Delivery Flow 360, an interactive prototype exploring how teams could track work moving through multiple stages. The prototype used sample data and was built with HTML, CSS, and JavaScript.`,
+        `It displayed progress, dependencies between teams, and time spent waiting versus actively working. I presented the concept to a panel of judges and explained its potential use and limitations.`,
       ],
       bullets: [
-        "Built the whole dashboard myself — layout, interactions and the calculations behind it",
-        "Used a shared delivery ID so the same piece of work could be followed across different tools",
-        "Separated waiting time from working time and compared each stage against its usual average",
-        "Added risk explanations and evidence behind each recommendation",
+        "Designed the dashboard and implemented its interactive timeline",
+        "Showed how a shared identifier could connect updates from different tools",
+        "Highlighted delays and dependencies to help users identify potential bottlenecks",
       ],
-      closing: `It was a prototype on fake data, not a real integration. The point was to show the idea was possible and what it would take to do it properly.`,
+      closing: `The prototype was not connected to company systems; it demonstrated a possible approach rather than a production solution.`,
     },
     {
       number: "03.3",
-      title: "Amplify: Asked to Keep Going",
+      title: "Organizing an Internal AI Tool Inventory",
       paragraphs: [
-        `The summer challenge didn't end with the summer. Leaders in Canadian Operations were interested, and Carlos created a gig so I could keep working on it — this time on Copilot Agent Amplify, which is about keeping track of the Copilot agents employees have built and making sure they're used responsibly.`,
-        `The problem changed in the fall. Microsoft handed over a list of agents that already existed, so instead of collecting them through a form, we had to deal with the ones already out there. I moved the records into Microsoft Lists and built Power Automate flows that email the owners and ask for the missing details or a confirmation.`,
+        `This work continued an idea from the summer's student innovation challenge. A full-time team asked me to help bring it to life by organizing information about AI assistants created by employees and following up when ownership or usage details were missing.`,
+        `A key priority was tracking potential exposure of personally identifiable information (PII) in assistant descriptions. I worked closely with the Risk Operations team to determine practical ways to identify records that needed review, while keeping people involved in making the assessment.`,
       ],
       bullets: [
-        "Moved the Excel list of agents into Microsoft Lists",
-        "Built and tested the automated owner emails and the verification steps",
-        "Worked on how the agent reads descriptions for maturity, category, missing fields and possible personal information",
-        "Kept the review rules on their own sheet so the results don't overwrite them",
+        "Organized existing records in a shared Microsoft Lists workspace",
+        "Built and tested automated follow-up messages for tool owners",
+        "Collaborated with Risk Operations on indicators for potential PII exposure",
       ],
-      closing: `The personal information part is only a flag — one keyword marks it as possible, two or more as likely — and a person still has to review every one of those before anyone calls it a problem.`,
+      closing: `Automated indicators helped flag records for follow-up; they did not make final judgments about PII exposure.`,
     },
     {
       number: "03.4",
-      title: "API Modernization Gig, Continued",
+      title: "Backend Service Modernization",
       paragraphs: [
-        `This one started in the summer, not the fall. I picked up API work through Sun Life's internal gig marketplace and kept going with it into the fall — my first real time in backend Java. With guidance from the API team, I moved two services onto the newest versions of Java, Spring Boot and Gradle.`,
-        `The code was honestly the easy part. Most of the gig was the pipeline — the checks that run after you push kept failing in ways I'd never seen, and I had to work through them one at a time.`,
+        `Through a separate internal assignment with a team called Crew200, I helped update its backend services and APIs, which allow applications to exchange data. With guidance from experienced developers, I updated Java, Spring Boot, and Gradle configurations.`,
+        `The work also involved updating tests, container and deployment settings, and investigating automated build and release checks. This gave me a practical view of the steps required to prepare backend changes for release.`,
       ],
       bullets: [
-        "MRAS UDA API: updated the Java, Spring and Gradle versions, the tests, the Docker image, the Jenkins config and the deployment files",
-        "FileNet HOCoding EventHub API: migrated the event consumer and its build, tests and deployment files",
-        "Cleaned up dependency and security findings that came up along the way",
+        "Updated dependencies, tests, and deployment configuration for two services",
+        "Resolved several build, dependency, and security findings during the migration",
       ],
-      closing: `I won't claim everything passed in the end — the changes went in and a few checks were still being worked through when the gig wrapped. What I learned is how much of backend work happens outside the code.`,
     },
     {
       number: "03.5",
-      title: "Banking MFE, One More Time",
-      paragraphs: [
-        `I stayed on the Banking micro-frontend too, just less than in the summer. Mostly small refinements — moving account number entry onto the Helios masked input, cleaning up validation and error messages, and building out a test workspace alongside the code.`,
-      ],
+      title: "Team Support and Documentation",
+      paragraphs: [`Alongside project work, I contributed to internal tools, technical documentation, and team coordination.`],
       bullets: [
-        "Moved account number entry to the Helios masked input and expanded the tests",
-        "Tidied up transit, institution and account number validation",
-        "Built a test workspace with instructions, requirement review notes and browser test output",
-        "Reviewed teammates' pull requests and helped sort out branch mix-ups before merging",
+        "Created a command-line checker for common front-end quality issues and refined it to reduce irrelevant results",
+        "Wrote setup, design, and deployment guides for project components",
+        "Reviewed interface elements for a brand update and documented areas needing changes",
+        "Led team check-ins and presented progress during a temporary sprint-coordination rotation",
       ],
-      closing: `The workspace was an experiment in using automation to make testing more repeatable. It doesn't mean every test in it passed.`,
     },
     {
       number: "03.6",
-      title: "Everything Else: Tools, Docs and Leading Sprints",
-      paragraphs: [`A good chunk of the fall wasn't feature work at all.`],
-      bullets: [
-        "Built UI Quality Guard, a small command-line tool that scans a front-end repo for leftover debug code, odd URLs, missing translations and accessibility gaps before a pull request",
-        "Ran it against the banking repo, cut down the false positives, and added a mode that only checks the files you changed",
-        "Wrote the design and deployment guides for Banking MFE and ChatBot",
-        "Reviewed two older widgets for an upcoming brand change and wrote up everywhere logos, alt text and old taglines show up",
-        "Rotated into the sprint-lead role for a few weeks — ran stand-ups, went through Jira, and demoed banking progress at sprint reviews",
+      title: "Professional Development",
+      paragraphs: [
+        `I attended student and company networking events, resume, cover letter, and interview workshops, and coffee chats with leaders in different departments, including data management and product management. These conversations helped me learn about roles outside my immediate team and consider possible career paths.`,
       ],
     },
     {
       number: "03.7",
-      title: "Networking, Coffee Chats and Workshops",
-      paragraphs: [
-        `I made a point of going to most of the networking events Sun Life put on this term, and I did a lot of coffee chats with people in areas I knew nothing about — backend, security, product, data. Those conversations ended up being some of the most useful hours of the term.`,
-        `I also went to the career workshops the company ran for students, including resume building and interview skills. The advice was mostly things I'd heard before, but hearing it from people who actually hire made it land differently.`,
-      ],
-      bullets: [
-        "Went to the student networking events and the bigger company-wide ones",
-        "Set up coffee chats across the business to learn what other teams actually do day to day",
-        "Attended the resume building and interview skills workshops",
-        "Talked to other co-ops and new grads about what their first year was really like",
-      ],
-      closing: `Talking to people outside my team was the fastest way to figure out what I might want to do next, and it made asking for help on my own projects a lot less intimidating.`,
-    },
-    {
-      number: "03.8",
       title: "Skills Developed",
       twoColumn: {
         left: {
           heading: "Technical",
           bullets: [
-            "Building shared components other teams can use",
-            "Accessible and bilingual interfaces",
-            "Backend basics: Java, Spring Boot and Gradle",
-            "Build and deployment troubleshooting",
-            "Microsoft Lists, Power Automate and Agent Builder",
-            "Prototyping dashboards in plain HTML, CSS and JavaScript",
+            "Developing reusable, accessible web features",
+            "Working across front-end and backend code",
+            "Testing and troubleshooting build pipelines",
+            "Prototyping and automating routine workflows",
           ],
         },
         right: {
           heading: "Professional",
           bullets: [
-            "Running stand-ups and leading sprints",
-            "Writing documentation other people can follow",
-            "Working with QE, backend and risk teams",
-            "Reviewing other people's code",
-            "Presenting to leadership and to judges",
-            "Being clear about what's finished and what isn't",
+            "Coordinating work and communicating progress",
+            "Writing clear technical documentation",
+            "Collaborating across roles and reviewing code",
+            "Presenting ideas and describing project limitations",
           ],
         },
       },
@@ -185,28 +146,28 @@ export const FALL_2026 = {
 
   photos: GALLERY_PHOTOS,
 
-  conclusion: `Fall was less about learning one stack and more about seeing how much of a product lives outside the code. The ChatBot taught me that a shared component is really a promise to every team using it. Delivery Flow 360 was the first time I had to sell an idea rather than just build it. Getting asked back to Amplify was the best part of the term, and it mostly came down to following through on the small stuff. And the API work showed me how much of a backend lives in the pipeline. I came in as a front-end developer and left with a much better picture of everything around it.`,
+  conclusion: `This term broadened my understanding of software development beyond building user interfaces. I worked with shared features used by multiple applications, gained introductory backend experience, and saw how testing, documentation, and release processes support a product. The innovation challenge also gave me experience presenting a technical concept and explaining its limits. Overall, I left the term better prepared to contribute across different stages of a development project and to communicate my work to both technical and non-technical audiences.`,
 
   acknowledgments: [
     {
       name: "Monica Blake",
       role: "Manager, Front-End",
-      note: "Monica backed me from the first term into the second. She let me take on work outside my lane, pointed me toward the sprint-lead rotation, and never made the extra scope feel like a risk.",
+      note: "I thank Monica for supporting my development across both terms, encouraging me to take on new responsibilities, and providing opportunities to contribute to team coordination.",
     },
     {
       name: "Audriana Andrews & Flora Liao",
       role: "Front-End Developers",
-      note: "Audriana and Flora were the two people I went to whenever a shared component did something I didn't expect. Flora also sat with me through the brand review and helped me cut it down to what actually mattered.",
+      note: "I thank Audriana and Flora for their guidance on shared front-end components and for their feedback during the brand review work.",
     },
     {
       name: "Megha Suri & Noah Farhood",
       role: "Software Engineers",
-      note: "Megha and Noah are the reason my first backend gig went anywhere. They walked me through the Java migration, and then through the pipeline failures I couldn't read on my own.",
+      note: "I thank Megha and Noah for guiding me through the service updates and helping me understand the build and deployment process.",
     },
     {
       name: "Carlos Orencio",
       role: "Director, AI Initiatives",
-      note: "Carlos turned a student competition entry into real work. He kept me on Amplify after the challenge ended and trusted me with the agent inventory and the review work — that's the reason this term looked the way it did.",
+      note: "I thank Carlos for the opportunity to contribute to the internal AI tool inventory and for his guidance on that work.",
     },
   ],
 };

@@ -40,7 +40,10 @@ const files = import.meta.glob(
 );
 
 for (const [path, url] of Object.entries(files)) {
-  const name = path.split("/").pop().replace(/\.[^.]+$/, "");
+  const name = path
+    .split("/")
+    .pop()
+    .replace(/(\.(png|jpe?g|webp|avif))+$/i, "");
   local[name] = url;
 }
 
@@ -65,6 +68,8 @@ export const SECTION_IMAGES = {
   banking: local.bankingDrawer || PLACEHOLDERS.banking,
   pencil: local.pencilNotification || PLACEHOLDERS.pencil,
   sunscore: local.agent || PLACEHOLDERS.sunscore,
+  chatbot: local.chatbot || null,
+  deliveryFlowTeam: local.deliveryFlowTeam || null,
 };
 
 export const GALLERY_PHOTOS = [
